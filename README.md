@@ -9,7 +9,7 @@ Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera k
 ### Podaci o timu (Popuniti pre predaje rada putem Pull Request-a)
 
 * **Član 1 (Vođa tima):** Dimitrije Vasov, broj indeksa 15/26
-* **Član 2:** Filip Brodjanac, broj indeksa 13/26
+* **Član 2:** Filip Brodjanac, broj indeksa 13/269
 * **Član 3:** Miloš Nešković, broj indeksa 9/26
 * **Frontend URL (GitHub Pages):** `https://...`
 * **Backend API URL (Render):** `https://...`
